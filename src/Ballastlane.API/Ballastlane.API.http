@@ -1,0 +1,6 @@
+@Ballastlane.API_HostAddress = http://localhost:5151
+
+GET {{Ballastlane.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
