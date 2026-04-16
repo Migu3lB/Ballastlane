@@ -1,0 +1,31 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.db
+*.db-shm
+*.db-wal
+appsettings.*.local.json
+
+## IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+
+## Node
+node_modules/
+dist/
+.env
+.env.local
+
+## OS
+Thumbs.db
+.DS_Store
+
+## Build
+[Bb]uild[Ll]og.*
+*.log
